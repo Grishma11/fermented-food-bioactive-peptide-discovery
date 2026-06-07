@@ -1,0 +1,145 @@
+food_source,protein_group,uniprot_accession,protein_name,digestion_method,protein_length,number_of_peptides
+milk,casein,P02666,Beta-casein [Cleaved into: Casoparan; Antioxidant peptide; Casohypotensin],trypsin_like,224,13
+milk,casein,P02666,Beta-casein [Cleaved into: Casoparan; Antioxidant peptide; Casohypotensin],chymotrypsin_like,224,23
+milk,casein,P02666,Beta-casein [Cleaved into: Casoparan; Antioxidant peptide; Casohypotensin],pepsin_like,224,35
+milk,casein,P02666,Beta-casein [Cleaved into: Casoparan; Antioxidant peptide; Casohypotensin],broad_microbial_proteolysis,224,2296
+milk,casein,P02663,Alpha-S2-casein [Cleaved into: Casocidin-1 (Casocidin-I)],trypsin_like,222,24
+milk,casein,P02663,Alpha-S2-casein [Cleaved into: Casocidin-1 (Casocidin-I)],chymotrypsin_like,222,26
+milk,casein,P02663,Alpha-S2-casein [Cleaved into: Casocidin-1 (Casocidin-I)],pepsin_like,222,27
+milk,casein,P02663,Alpha-S2-casein [Cleaved into: Casocidin-1 (Casocidin-I)],broad_microbial_proteolysis,222,2265
+milk,casein,P02662,Alpha-S1-casein (allergen Bos d 8) [Cleaved into: Antioxidant peptide],trypsin_like,214,18
+milk,casein,P02662,Alpha-S1-casein (allergen Bos d 8) [Cleaved into: Antioxidant peptide],chymotrypsin_like,214,24
+milk,casein,P02662,Alpha-S1-casein (allergen Bos d 8) [Cleaved into: Antioxidant peptide],pepsin_like,214,26
+milk,casein,P02662,Alpha-S1-casein (allergen Bos d 8) [Cleaved into: Antioxidant peptide],broad_microbial_proteolysis,214,2204
+soy,glycinin,P04776,Glycinin G1 (Glycinin 11S G1) (Glycinin A1aB1b) (allergen Gly m 6) [Cleaved into: Glycinin A1a subunit (Glycinin acidic 1a subunit); Glycinin Bx subunit (Glycinin basic x subunit) (Glycinin B1b subunit) (Glycinin basic 1b subunit)],trypsin_like,495,32
+soy,glycinin,P04776,Glycinin G1 (Glycinin 11S G1) (Glycinin A1aB1b) (allergen Gly m 6) [Cleaved into: Glycinin A1a subunit (Glycinin acidic 1a subunit); Glycinin Bx subunit (Glycinin basic x subunit) (Glycinin B1b subunit) (Glycinin basic 1b subunit)],chymotrypsin_like,495,59
+soy,glycinin,P04776,Glycinin G1 (Glycinin 11S G1) (Glycinin A1aB1b) (allergen Gly m 6) [Cleaved into: Glycinin A1a subunit (Glycinin acidic 1a subunit); Glycinin Bx subunit (Glycinin basic x subunit) (Glycinin B1b subunit) (Glycinin basic 1b subunit)],pepsin_like,495,61
+soy,glycinin,P04776,Glycinin G1 (Glycinin 11S G1) (Glycinin A1aB1b) (allergen Gly m 6) [Cleaved into: Glycinin A1a subunit (Glycinin acidic 1a subunit); Glycinin Bx subunit (Glycinin basic x subunit) (Glycinin B1b subunit) (Glycinin basic 1b subunit)],broad_microbial_proteolysis,495,5079
+soy,glycinin,P04405,Glycinin G2 (Glycinin 11S G2) (Glycinin A2B1a) (allergen Gly m 6) [Cleaved into: Glycinin A2 subunit; Glycinin B1a subunit],trypsin_like,485,30
+soy,glycinin,P04405,Glycinin G2 (Glycinin 11S G2) (Glycinin A2B1a) (allergen Gly m 6) [Cleaved into: Glycinin A2 subunit; Glycinin B1a subunit],chymotrypsin_like,485,56
+soy,glycinin,P04405,Glycinin G2 (Glycinin 11S G2) (Glycinin A2B1a) (allergen Gly m 6) [Cleaved into: Glycinin A2 subunit; Glycinin B1a subunit],pepsin_like,485,58
+soy,glycinin,P04405,Glycinin G2 (Glycinin 11S G2) (Glycinin A2B1a) (allergen Gly m 6) [Cleaved into: Glycinin A2 subunit; Glycinin B1a subunit],broad_microbial_proteolysis,485,4986
+soy,glycinin,P04347,Glycinin G5 (Glycinin 11S G5) (Glycinin A3B4) (allergen Gly m 6) [Cleaved into: Glycinin A3 subunit; Glycinin B4 subunit],trypsin_like,516,32
+soy,glycinin,P04347,Glycinin G5 (Glycinin 11S G5) (Glycinin A3B4) (allergen Gly m 6) [Cleaved into: Glycinin A3 subunit; Glycinin B4 subunit],chymotrypsin_like,516,58
+soy,glycinin,P04347,Glycinin G5 (Glycinin 11S G5) (Glycinin A3B4) (allergen Gly m 6) [Cleaved into: Glycinin A3 subunit; Glycinin B4 subunit],pepsin_like,516,63
+soy,glycinin,P04347,Glycinin G5 (Glycinin 11S G5) (Glycinin A3B4) (allergen Gly m 6) [Cleaved into: Glycinin A3 subunit; Glycinin B4 subunit],broad_microbial_proteolysis,516,5254
+soy,glycinin,P11828,Glycinin G3 (Glycinin 11S G3) (Glycinin A1bB2) (allergen Gly m 6) [Cleaved into: Glycinin A1b subunit (Glycinin A subunit); Glycinin B2 subunit (Glycinin B subunit)],trypsin_like,481,27
+soy,glycinin,P11828,Glycinin G3 (Glycinin 11S G3) (Glycinin A1bB2) (allergen Gly m 6) [Cleaved into: Glycinin A1b subunit (Glycinin A subunit); Glycinin B2 subunit (Glycinin B subunit)],chymotrypsin_like,481,61
+soy,glycinin,P11828,Glycinin G3 (Glycinin 11S G3) (Glycinin A1bB2) (allergen Gly m 6) [Cleaved into: Glycinin A1b subunit (Glycinin A subunit); Glycinin B2 subunit (Glycinin B subunit)],pepsin_like,481,62
+soy,glycinin,P11828,Glycinin G3 (Glycinin 11S G3) (Glycinin A1bB2) (allergen Gly m 6) [Cleaved into: Glycinin A1b subunit (Glycinin A subunit); Glycinin B2 subunit (Glycinin B subunit)],broad_microbial_proteolysis,481,4953
+soy,glycinin,P02858,Glycinin G4 (Glycinin 11S G4) (Glycinin A5A4B3) (allergen Gly m 6) [Cleaved into: Glycinin A5 subunit; Glycinin A4 subunit; Glycinin B3 subunit],trypsin_like,563,41
+soy,glycinin,P02858,Glycinin G4 (Glycinin 11S G4) (Glycinin A5A4B3) (allergen Gly m 6) [Cleaved into: Glycinin A5 subunit; Glycinin A4 subunit; Glycinin B3 subunit],chymotrypsin_like,563,62
+soy,glycinin,P02858,Glycinin G4 (Glycinin 11S G4) (Glycinin A5A4B3) (allergen Gly m 6) [Cleaved into: Glycinin A5 subunit; Glycinin A4 subunit; Glycinin B3 subunit],pepsin_like,563,66
+soy,glycinin,P02858,Glycinin G4 (Glycinin 11S G4) (Glycinin A5A4B3) (allergen Gly m 6) [Cleaved into: Glycinin A5 subunit; Glycinin A4 subunit; Glycinin B3 subunit],broad_microbial_proteolysis,563,5646
+soy,beta-conglycinin,P25974,Beta-conglycinin beta subunit 1 (CG-beta-1) (Beta-conglycinin beta subunit) (allergen Gly m 5),trypsin_like,439,41
+soy,beta-conglycinin,P25974,Beta-conglycinin beta subunit 1 (CG-beta-1) (Beta-conglycinin beta subunit) (allergen Gly m 5),chymotrypsin_like,439,56
+soy,beta-conglycinin,P25974,Beta-conglycinin beta subunit 1 (CG-beta-1) (Beta-conglycinin beta subunit) (allergen Gly m 5),pepsin_like,439,61
+soy,beta-conglycinin,P25974,Beta-conglycinin beta subunit 1 (CG-beta-1) (Beta-conglycinin beta subunit) (allergen Gly m 5),broad_microbial_proteolysis,439,4504
+soy,beta-conglycinin,P11827,Beta-conglycinin alpha' subunit (CG-alpha'-1) (Beta-conglycinin alpha prime subunit) (allergen Gly m 5),trypsin_like,621,62
+soy,beta-conglycinin,P11827,Beta-conglycinin alpha' subunit (CG-alpha'-1) (Beta-conglycinin alpha prime subunit) (allergen Gly m 5),chymotrypsin_like,621,64
+soy,beta-conglycinin,P11827,Beta-conglycinin alpha' subunit (CG-alpha'-1) (Beta-conglycinin alpha prime subunit) (allergen Gly m 5),pepsin_like,621,68
+soy,beta-conglycinin,P11827,Beta-conglycinin alpha' subunit (CG-alpha'-1) (Beta-conglycinin alpha prime subunit) (allergen Gly m 5),broad_microbial_proteolysis,621,6296
+soy,beta-conglycinin,P0DO16,Beta-conglycinin alpha subunit 1 (CG-alpha-1) (Beta-conglycinin alpha subunit) (allergen Gly m 5),trypsin_like,605,59
+soy,beta-conglycinin,P0DO16,Beta-conglycinin alpha subunit 1 (CG-alpha-1) (Beta-conglycinin alpha subunit) (allergen Gly m 5),chymotrypsin_like,605,66
+soy,beta-conglycinin,P0DO16,Beta-conglycinin alpha subunit 1 (CG-alpha-1) (Beta-conglycinin alpha subunit) (allergen Gly m 5),pepsin_like,605,70
+soy,beta-conglycinin,P0DO16,Beta-conglycinin alpha subunit 1 (CG-alpha-1) (Beta-conglycinin alpha subunit) (allergen Gly m 5),broad_microbial_proteolysis,605,6097
+soy,beta-conglycinin,P0DO15,Beta-conglycinin alpha subunit 2 (CG-alpha-2) (Beta-conglycinin alpha-related subunit) (allergen Gly m 5),trypsin_like,605,59
+soy,beta-conglycinin,P0DO15,Beta-conglycinin alpha subunit 2 (CG-alpha-2) (Beta-conglycinin alpha-related subunit) (allergen Gly m 5),chymotrypsin_like,605,66
+soy,beta-conglycinin,P0DO15,Beta-conglycinin alpha subunit 2 (CG-alpha-2) (Beta-conglycinin alpha-related subunit) (allergen Gly m 5),pepsin_like,605,70
+soy,beta-conglycinin,P0DO15,Beta-conglycinin alpha subunit 2 (CG-alpha-2) (Beta-conglycinin alpha-related subunit) (allergen Gly m 5),broad_microbial_proteolysis,605,6097
+soy,beta-conglycinin,F7J077,Beta-conglycinin beta subunit 2 (CG-beta-2) (allergen Gly m 5),trypsin_like,439,41
+soy,beta-conglycinin,F7J077,Beta-conglycinin beta subunit 2 (CG-beta-2) (allergen Gly m 5),chymotrypsin_like,439,56
+soy,beta-conglycinin,F7J077,Beta-conglycinin beta subunit 2 (CG-beta-2) (allergen Gly m 5),pepsin_like,439,61
+soy,beta-conglycinin,F7J077,Beta-conglycinin beta subunit 2 (CG-beta-2) (allergen Gly m 5),broad_microbial_proteolysis,439,4501
+wheat,glutenin,P10388,"Glutenin, high molecular weight subunit DX5",trypsin_like,848,9
+wheat,glutenin,P10388,"Glutenin, high molecular weight subunit DX5",chymotrypsin_like,848,52
+wheat,glutenin,P10388,"Glutenin, high molecular weight subunit DX5",pepsin_like,848,53
+wheat,glutenin,P10388,"Glutenin, high molecular weight subunit DX5",broad_microbial_proteolysis,848,4637
+wheat,glutenin,P10386,"Glutenin, low molecular weight subunit 1D1",trypsin_like,307,6
+wheat,glutenin,P10386,"Glutenin, low molecular weight subunit 1D1",chymotrypsin_like,307,29
+wheat,glutenin,P10386,"Glutenin, low molecular weight subunit 1D1",pepsin_like,307,37
+wheat,glutenin,P10386,"Glutenin, low molecular weight subunit 1D1",broad_microbial_proteolysis,307,2901
+wheat,glutenin,P10387,"Glutenin, high molecular weight subunit DY10",trypsin_like,648,13
+wheat,glutenin,P10387,"Glutenin, high molecular weight subunit DY10",chymotrypsin_like,648,35
+wheat,glutenin,P10387,"Glutenin, high molecular weight subunit DY10",pepsin_like,648,38
+wheat,glutenin,P10387,"Glutenin, high molecular weight subunit DY10",broad_microbial_proteolysis,648,4511
+wheat,gliadin,P18573,Alpha/beta-gliadin MM1 (Prolamin),trypsin_like,307,3
+wheat,gliadin,P18573,Alpha/beta-gliadin MM1 (Prolamin),chymotrypsin_like,307,24
+wheat,gliadin,P18573,Alpha/beta-gliadin MM1 (Prolamin),pepsin_like,307,39
+wheat,gliadin,P18573,Alpha/beta-gliadin MM1 (Prolamin),broad_microbial_proteolysis,307,2781
+wheat,gliadin,P04730,Gamma-gliadin (Gliadin B-III),trypsin_like,244,5
+wheat,gliadin,P04730,Gamma-gliadin (Gliadin B-III),chymotrypsin_like,244,19
+wheat,gliadin,P04730,Gamma-gliadin (Gliadin B-III),pepsin_like,244,24
+wheat,gliadin,P04730,Gamma-gliadin (Gliadin B-III),broad_microbial_proteolysis,244,2393
+wheat,gliadin,P08453,Gamma-gliadin,trypsin_like,327,2
+wheat,gliadin,P08453,Gamma-gliadin,chymotrypsin_like,327,20
+wheat,gliadin,P08453,Gamma-gliadin,pepsin_like,327,33
+wheat,gliadin,P08453,Gamma-gliadin,broad_microbial_proteolysis,327,2732
+wheat,gliadin,P08079,Gamma-gliadin,trypsin_like,251,1
+wheat,gliadin,P08079,Gamma-gliadin,chymotrypsin_like,251,13
+wheat,gliadin,P08079,Gamma-gliadin,pepsin_like,251,26
+wheat,gliadin,P08079,Gamma-gliadin,broad_microbial_proteolysis,251,2314
+wheat,gliadin,P21292,Gamma-gliadin,trypsin_like,302,2
+wheat,gliadin,P21292,Gamma-gliadin,chymotrypsin_like,302,17
+wheat,gliadin,P21292,Gamma-gliadin,pepsin_like,302,34
+wheat,gliadin,P21292,Gamma-gliadin,broad_microbial_proteolysis,302,2746
+pea,legumin,P02857,Legumin A [Cleaved into: Legumin A alpha chain (Legumin A acidic chain); Legumin A beta chain (Legumin A basic chain)],trypsin_like,517,56
+pea,legumin,P02857,Legumin A [Cleaved into: Legumin A alpha chain (Legumin A acidic chain); Legumin A beta chain (Legumin A basic chain)],chymotrypsin_like,517,62
+pea,legumin,P02857,Legumin A [Cleaved into: Legumin A alpha chain (Legumin A acidic chain); Legumin A beta chain (Legumin A basic chain)],pepsin_like,517,66
+pea,legumin,P02857,Legumin A [Cleaved into: Legumin A alpha chain (Legumin A acidic chain); Legumin A beta chain (Legumin A basic chain)],broad_microbial_proteolysis,517,5240
+pea,legumin,P15838,Legumin A2 [Cleaved into: Legumin A2 alpha chain (Legumin A2 acidic chain); Legumin A2 beta chain (Legumin A2 basic chain)],trypsin_like,520,57
+pea,legumin,P15838,Legumin A2 [Cleaved into: Legumin A2 alpha chain (Legumin A2 acidic chain); Legumin A2 beta chain (Legumin A2 basic chain)],chymotrypsin_like,520,62
+pea,legumin,P15838,Legumin A2 [Cleaved into: Legumin A2 alpha chain (Legumin A2 acidic chain); Legumin A2 beta chain (Legumin A2 basic chain)],pepsin_like,520,65
+pea,legumin,P15838,Legumin A2 [Cleaved into: Legumin A2 alpha chain (Legumin A2 acidic chain); Legumin A2 beta chain (Legumin A2 basic chain)],broad_microbial_proteolysis,520,5226
+pea,legumin,P05693,Legumin K [Cleaved into: Legumin K alpha chain (Legumin K acidic chain); Legumin K beta chain (Legumin K basic chain)],trypsin_like,350,33
+pea,legumin,P05693,Legumin K [Cleaved into: Legumin K alpha chain (Legumin K acidic chain); Legumin K beta chain (Legumin K basic chain)],chymotrypsin_like,350,34
+pea,legumin,P05693,Legumin K [Cleaved into: Legumin K alpha chain (Legumin K acidic chain); Legumin K beta chain (Legumin K basic chain)],pepsin_like,350,36
+pea,legumin,P05693,Legumin K [Cleaved into: Legumin K alpha chain (Legumin K acidic chain); Legumin K beta chain (Legumin K basic chain)],broad_microbial_proteolysis,350,3577
+pea,legumin,P05692,Legumin J [Cleaved into: Legumin J alpha chain (Legumin J acidic chain); Legumin J beta chain (Legumin J basic chain)],trypsin_like,503,44
+pea,legumin,P05692,Legumin J [Cleaved into: Legumin J alpha chain (Legumin J acidic chain); Legumin J beta chain (Legumin J basic chain)],chymotrypsin_like,503,51
+pea,legumin,P05692,Legumin J [Cleaved into: Legumin J alpha chain (Legumin J acidic chain); Legumin J beta chain (Legumin J basic chain)],pepsin_like,503,55
+pea,legumin,P05692,Legumin J [Cleaved into: Legumin J alpha chain (Legumin J acidic chain); Legumin J beta chain (Legumin J basic chain)],broad_microbial_proteolysis,503,5123
+pea,legumin,P14594,Legumin B [Cleaved into: Legumin B alpha chain (Legumin B acidic chain); Legumin B beta chain (Legumin B basic chain)],trypsin_like,338,37
+pea,legumin,P14594,Legumin B [Cleaved into: Legumin B alpha chain (Legumin B acidic chain); Legumin B beta chain (Legumin B basic chain)],chymotrypsin_like,338,30
+pea,legumin,P14594,Legumin B [Cleaved into: Legumin B alpha chain (Legumin B acidic chain); Legumin B beta chain (Legumin B basic chain)],pepsin_like,338,31
+pea,legumin,P14594,Legumin B [Cleaved into: Legumin B alpha chain (Legumin B acidic chain); Legumin B beta chain (Legumin B basic chain)],broad_microbial_proteolysis,338,3403
+pea,vicilin,P13918,Vicilin,trypsin_like,459,47
+pea,vicilin,P13918,Vicilin,chymotrypsin_like,459,58
+pea,vicilin,P13918,Vicilin,pepsin_like,459,61
+pea,vicilin,P13918,Vicilin,broad_microbial_proteolysis,459,4708
+pea,vicilin,P02856,"Vicilin, 14 kDa component",trypsin_like,124,15
+pea,vicilin,P02856,"Vicilin, 14 kDa component",chymotrypsin_like,124,19
+pea,vicilin,P02856,"Vicilin, 14 kDa component",pepsin_like,124,19
+pea,vicilin,P02856,"Vicilin, 14 kDa component",broad_microbial_proteolysis,124,1247
+pea,vicilin,P02854,Provicilin (Type B),trypsin_like,410,41
+pea,vicilin,P02854,Provicilin (Type B),chymotrypsin_like,410,52
+pea,vicilin,P02854,Provicilin (Type B),pepsin_like,410,53
+pea,vicilin,P02854,Provicilin (Type B),broad_microbial_proteolysis,410,4219
+pea,vicilin,P02855,Provicilin (Type A),trypsin_like,275,34
+pea,vicilin,P02855,Provicilin (Type A),chymotrypsin_like,275,27
+pea,vicilin,P02855,Provicilin (Type A),pepsin_like,275,29
+pea,vicilin,P02855,Provicilin (Type A),broad_microbial_proteolysis,275,2835
+pea,vicilin,P13919,Convicilin,trypsin_like,386,53
+pea,vicilin,P13919,Convicilin,chymotrypsin_like,386,42
+pea,vicilin,P13919,Convicilin,pepsin_like,386,44
+pea,vicilin,P13919,Convicilin,broad_microbial_proteolysis,386,3765
+oat,avenin,P80356,Avenin-3 (Prolamin),trypsin_like,220,5
+oat,avenin,P80356,Avenin-3 (Prolamin),chymotrypsin_like,220,25
+oat,avenin,P80356,Avenin-3 (Prolamin),pepsin_like,220,27
+oat,avenin,P80356,Avenin-3 (Prolamin),broad_microbial_proteolysis,220,1971
+oat,avenin,P27919,Avenin,trypsin_like,214,22
+oat,avenin,P27919,Avenin,chymotrypsin_like,214,26
+oat,avenin,P27919,Avenin,pepsin_like,214,32
+oat,avenin,P27919,Avenin,broad_microbial_proteolysis,214,2236
+oat,avenin,Q09114,Avenin-E (Alpha-2 avenin) (Avenin N9) (Celiac immunoreactive protein 3) (CIP-3) (Prolamin),trypsin_like,182,5
+oat,avenin,Q09114,Avenin-E (Alpha-2 avenin) (Avenin N9) (Celiac immunoreactive protein 3) (CIP-3) (Prolamin),chymotrypsin_like,182,24
+oat,avenin,Q09114,Avenin-E (Alpha-2 avenin) (Avenin N9) (Celiac immunoreactive protein 3) (CIP-3) (Prolamin),pepsin_like,182,26
+oat,avenin,Q09114,Avenin-E (Alpha-2 avenin) (Avenin N9) (Celiac immunoreactive protein 3) (CIP-3) (Prolamin),broad_microbial_proteolysis,182,1755
+oat,avenin,Q09095,Avenin-A (Celiac immunoreactive protein 1) (CIP-1) (Gamma-4 avenin) (Prolamin),trypsin_like,34,0
+oat,avenin,Q09095,Avenin-A (Celiac immunoreactive protein 1) (CIP-1) (Gamma-4 avenin) (Prolamin),chymotrypsin_like,34,7
+oat,avenin,Q09095,Avenin-A (Celiac immunoreactive protein 1) (CIP-1) (Gamma-4 avenin) (Prolamin),pepsin_like,34,8
+oat,avenin,Q09095,Avenin-A (Celiac immunoreactive protein 1) (CIP-1) (Gamma-4 avenin) (Prolamin),broad_microbial_proteolysis,34,288
+oat,avenin,Q09097,Avenin-F (Celiac immunoreactive protein 2) (CIP-2) (Gamma-3-avenin) (Prolamin),trypsin_like,43,0
+oat,avenin,Q09097,Avenin-F (Celiac immunoreactive protein 2) (CIP-2) (Gamma-3-avenin) (Prolamin),chymotrypsin_like,43,6
+oat,avenin,Q09097,Avenin-F (Celiac immunoreactive protein 2) (CIP-2) (Gamma-3-avenin) (Prolamin),pepsin_like,43,7
+oat,avenin,Q09097,Avenin-F (Celiac immunoreactive protein 2) (CIP-2) (Gamma-3-avenin) (Prolamin),broad_microbial_proteolysis,43,356

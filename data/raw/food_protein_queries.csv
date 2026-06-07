@@ -1,0 +1,11 @@
+food_source,protein_group,organism,uniprot_query
+milk,casein,Bos taurus,"casein AND organism_id:9913 AND reviewed:true"
+soy,glycinin,Glycine max,"glycinin AND organism_id:3847 AND reviewed:true"
+soy,beta-conglycinin,Glycine max,"conglycinin AND organism_id:3847 AND reviewed:true"
+wheat,glutenin,Triticum aestivum,"glutenin AND organism_id:4565 AND reviewed:true"
+wheat,gliadin,Triticum aestivum,"gliadin AND organism_id:4565 AND reviewed:true"
+pea,legumin,Pisum sativum,"legumin AND organism_id:3888 AND reviewed:true"
+pea,vicilin,Pisum sativum,"vicilin AND organism_id:3888 AND reviewed:true"
+rice,glutelin,Oryza sativa,"glutelin AND organism_id:4530 AND reviewed:true"
+oat,avenin,Avena sativa,"avenin AND organism_id:4498 AND reviewed:true"
+chlorella,protein,Chlorella vulgaris,"protein AND Chlorella vulgaris AND reviewed:true"

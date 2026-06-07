@@ -1,0 +1,5 @@
+target_name,biological_relevance,structure_source,structure_id,notes
+ACE,ACE-inhibitory peptides; cardiovascular and metabolic relevance,PDB or AlphaFold DB,to_be_filled,Use if focusing on ACE-inhibitory food peptides
+DPP-IV,Gut hormone metabolism; glucose regulation relevance,PDB or AlphaFold DB,to_be_filled,Useful for gut-brain/metabolic angle
+COX-2,Inflammation-related target,PDB or AlphaFold DB,to_be_filled,Use for anti-inflammatory prioritisation
+MAO-B,Neuroactive metabolism; advanced gut-brain relevance,PDB or AlphaFold DB,to_be_filled,Use carefully; more advanced interpretation required

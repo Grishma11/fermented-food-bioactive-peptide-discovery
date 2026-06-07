@@ -1,0 +1,14 @@
+Docking preparation notes
+=========================
+
+This folder contains top peptide candidates selected for future molecular docking.
+Docking should be treated as a preliminary structure-based prioritisation step.
+It is not proof of biological activity.
+
+Suggested workflow:
+1. Select target protein structure from PDB or AlphaFold DB.
+2. Prepare receptor structure.
+3. Generate peptide 3D structures.
+4. Dock top peptides using AutoDock Vina or another docking tool.
+5. Rank peptides by binding energy and interaction pattern.
+6. Discuss limitations clearly.

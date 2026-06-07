@@ -1,0 +1,61 @@
+<svg width="950" height="660" xmlns="http://www.w3.org/2000/svg">
+<rect width="100%" height="100%" fill="white"/>
+<text x="30" y="35" font-size="22" font-family="Arial" font-weight="bold">Peptide length distribution</text>
+<text x="30" y="87" font-size="14" font-family="Arial">18</text>
+<rect x="260" y="70" width="1.2394957983193278" height="20" fill="#4C78A8"/>
+<text x="269.23949579831935" y="86" font-size="13" font-family="Arial">2</text>
+<text x="30" y="117" font-size="14" font-family="Arial">20</text>
+<rect x="260" y="100" width="1.8592436974789917" height="20" fill="#4C78A8"/>
+<text x="269.859243697479" y="116" font-size="13" font-family="Arial">3</text>
+<text x="30" y="147" font-size="14" font-family="Arial">15</text>
+<rect x="260" y="130" width="1.8592436974789917" height="20" fill="#4C78A8"/>
+<text x="269.859243697479" y="146" font-size="13" font-family="Arial">3</text>
+<text x="30" y="177" font-size="14" font-family="Arial">17</text>
+<rect x="260" y="160" width="2.4789915966386555" height="20" fill="#4C78A8"/>
+<text x="270.47899159663865" y="176" font-size="13" font-family="Arial">4</text>
+<text x="30" y="207" font-size="14" font-family="Arial">16</text>
+<rect x="260" y="190" width="3.0987394957983194" height="20" fill="#4C78A8"/>
+<text x="271.0987394957983" y="206" font-size="13" font-family="Arial">5</text>
+<text x="30" y="237" font-size="14" font-family="Arial">14</text>
+<rect x="260" y="220" width="4.338235294117647" height="20" fill="#4C78A8"/>
+<text x="272.3382352941176" y="236" font-size="13" font-family="Arial">7</text>
+<text x="30" y="267" font-size="14" font-family="Arial">13</text>
+<rect x="260" y="250" width="5.5777310924369745" height="20" fill="#4C78A8"/>
+<text x="273.577731092437" y="266" font-size="13" font-family="Arial">9</text>
+<text x="30" y="297" font-size="14" font-family="Arial">19</text>
+<rect x="260" y="280" width="5.5777310924369745" height="20" fill="#4C78A8"/>
+<text x="273.577731092437" y="296" font-size="13" font-family="Arial">9</text>
+<text x="30" y="327" font-size="14" font-family="Arial">2</text>
+<rect x="260" y="310" width="277.6470588235294" height="20" fill="#4C78A8"/>
+<text x="545.6470588235294" y="326" font-size="13" font-family="Arial">448</text>
+<text x="30" y="357" font-size="14" font-family="Arial">3</text>
+<rect x="260" y="340" width="539.8004201680673" height="20" fill="#4C78A8"/>
+<text x="807.8004201680673" y="356" font-size="13" font-family="Arial">871</text>
+<text x="30" y="387" font-size="14" font-family="Arial">12</text>
+<rect x="260" y="370" width="568.3088235294118" height="20" fill="#4C78A8"/>
+<text x="836.3088235294118" y="386" font-size="13" font-family="Arial">917</text>
+<text x="30" y="417" font-size="14" font-family="Arial">11</text>
+<rect x="260" y="400" width="568.9285714285714" height="20" fill="#4C78A8"/>
+<text x="836.9285714285714" y="416" font-size="13" font-family="Arial">918</text>
+<text x="30" y="447" font-size="14" font-family="Arial">10</text>
+<rect x="260" y="430" width="570.1680672268908" height="20" fill="#4C78A8"/>
+<text x="838.1680672268908" y="446" font-size="13" font-family="Arial">920</text>
+<text x="30" y="477" font-size="14" font-family="Arial">9</text>
+<rect x="260" y="460" width="571.40756302521" height="20" fill="#4C78A8"/>
+<text x="839.40756302521" y="476" font-size="13" font-family="Arial">922</text>
+<text x="30" y="507" font-size="14" font-family="Arial">8</text>
+<rect x="260" y="490" width="577.6050420168067" height="20" fill="#4C78A8"/>
+<text x="845.6050420168067" y="506" font-size="13" font-family="Arial">932</text>
+<text x="30" y="537" font-size="14" font-family="Arial">7</text>
+<rect x="260" y="520" width="581.3235294117648" height="20" fill="#4C78A8"/>
+<text x="849.3235294117648" y="536" font-size="13" font-family="Arial">938</text>
+<text x="30" y="567" font-size="14" font-family="Arial">4</text>
+<rect x="260" y="550" width="582.5630252100841" height="20" fill="#4C78A8"/>
+<text x="850.5630252100841" y="566" font-size="13" font-family="Arial">940</text>
+<text x="30" y="597" font-size="14" font-family="Arial">5</text>
+<rect x="260" y="580" width="586.281512605042" height="20" fill="#4C78A8"/>
+<text x="854.281512605042" y="596" font-size="13" font-family="Arial">946</text>
+<text x="30" y="627" font-size="14" font-family="Arial">6</text>
+<rect x="260" y="610" width="590.0" height="20" fill="#4C78A8"/>
+<text x="858.0" y="626" font-size="13" font-family="Arial">952</text>
+</svg>

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# large/generated intermediate data
+data/processed/generated_peptides.csv
+
+# optional: keep final result files, ignore only very large files
+*.log
+.DS_Store
